@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Minimal - 미니멀 카페</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Café Minimal</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">홈</a></li>
+                <li><a href="#about" class="nav-link">소개</a></li>
+                <li><a href="#menu" class="nav-link">메뉴</a></li>
+                <li><a href="#gallery" class="nav-link">갤러리</a></li>
+                <li><a href="#reviews" class="nav-link">리뷰</a></li>
+                <li><a href="#location" class="nav-link">위치</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="다크모드 토글">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Café Minimal</h1>
+            <p class="hero-subtitle">일상 속 작은 여유를 만나보세요</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">브랜드 소개</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        Café Minimal은 단순함 속에서 찾는 진정한 커피의 맛을 추구합니다.
+                    </p>
+                    <p>
+                        최고의 원두를 엄선하여 로스팅하고, 바리스타의 정성으로 한 잔씩 내려드립니다.
+                        복잡한 것들을 덜어내고, 본질에 집중하는 미니멀한 공간에서
+                        당신만의 특별한 시간을 보내보세요.
+                    </p>
+                    <p>
+                        우리는 커피 한 잔이 주는 작은 행복을 믿습니다.
+                        매일의 일상 속에서 잠시 멈춰 서서, 자신만의 여유를 찾을 수 있는 공간을 제공합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">메뉴</h2>
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h3 class="menu-category-title">커피</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">에스프레소</span>
+                                <span class="menu-item-price">4,500원</span>
+                            </div>
+                            <p class="menu-item-desc">진한 에스프레소의 깊은 맛</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">아메리카노</span>
+                                <span class="menu-item-price">5,000원</span>
+                            </div>
+                            <p class="menu-item-desc">깔끔하고 부드러운 맛</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">카페라떼</span>
+                                <span class="menu-item-price">5,500원</span>
+                            </div>
+                            <p class="menu-item-desc">부드러운 우유와의 조화</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">카푸치노</span>
+                                <span class="menu-item-price">5,500원</span>
+                            </div>
+                            <p class="menu-item-desc">우유 거품이 올라간 클래식한 맛</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">카라멜 마키아토</span>
+                                <span class="menu-item-price">6,000원</span>
+                            </div>
+                            <p class="menu-item-desc">달콤한 카라멜과 에스프레소</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3 class="menu-category-title">논커피</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">초콜릿 라떼</span>
+                                <span class="menu-item-price">6,000원</span>
+                            </div>
+                            <p class="menu-item-desc">진한 초콜릿의 달콤함</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">그린티 라떼</span>
+                                <span class="menu-item-price">6,000원</span>
+                            </div>
+                            <p class="menu-item-desc">향긋한 녹차와 우유</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">레몬에이드</span>
+                                <span class="menu-item-price">5,500원</span>
+                            </div>
+                            <p class="menu-item-desc">상큼한 레몬의 시원함</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3 class="menu-category-title">디저트</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">치즈케이크</span>
+                                <span class="menu-item-price">7,000원</span>
+                            </div>
+                            <p class="menu-item-desc">부드러운 크림치즈 케이크</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">초콜릿 케이크</span>
+                                <span class="menu-item-price">7,500원</span>
+                            </div>
+                            <p class="menu-item-desc">진한 다크 초콜릿 케이크</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-item-name">마들렌</span>
+                                <span class="menu-item-price">3,500원</span>
+                            </div>
+                            <p class="menu-item-desc">향긋한 버터의 풍미</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title">갤러리</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span class="gallery-icon">☕</span>
+                        <p>카페 인테리어</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span class="gallery-icon">🍰</span>
+                        <p>디저트</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span class="gallery-icon">🌿</span>
+                        <p>카페 분위기</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span class="gallery-icon">☕</span>
+                        <p>커피 제조</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span class="gallery-icon">📸</span>
+                        <p>인스타그램</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span class="gallery-icon">✨</span>
+                        <p>특별한 순간</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">고객 리뷰</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"정말 편안하고 아늑한 분위기예요. 커피도 맛있고 직원분들도 친절하세요!"</p>
+                    <p class="review-author">- 김○○님</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"미니멀한 디자인이 마음에 들어요. 여기서 책 읽으며 시간 보내기 좋아요."</p>
+                    <p class="review-author">- 이○○님</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"치즈케이크가 정말 맛있어요! 커피와 함께 먹으면 최고예요."</p>
+                    <p class="review-author">- 박○○님</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="section">
+        <div class="container">
+            <h2 class="section-title">위치 및 연락처</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-item">
+                        <h3 class="info-title">주소</h3>
+                        <p class="info-text">서울특별시 강남구 테헤란로 123</p>
+                    </div>
+                    <div class="info-item">
+                        <h3 class="info-title">전화번호</h3>
+                        <p class="info-text">02-1234-5678</p>
+                    </div>
+                    <div class="info-item">
+                        <h3 class="info-title">운영시간</h3>
+                        <p class="info-text">월-일: 08:00 - 22:00</p>
+                    </div>
+                    <div class="info-item">
+                        <h3 class="info-title">이메일</h3>
+                        <p class="info-text">info@cafeminimal.com</p>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <p>지도 영역</p>
+                        <p class="map-note">실제 구현 시 지도 API를 연동하세요</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Button -->
+    <button class="contact-btn" id="contactBtn">
+        <span>문의하기</span>
+    </button>
+
+    <!-- Contact Modal -->
+    <div class="modal" id="contactModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2>문의하기</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">이름</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">문의내용</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="form-submit">전송하기</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Café Minimal</h3>
+                    <p>일상 속 작은 여유를 만나보세요</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="인스타그램">📷</a>
+                    <a href="#" class="social-link" aria-label="페이스북">📘</a>
+                    <a href="#" class="social-link" aria-label="카카오톡">💬</a>
+                </div>
+            </div>
+            <p class="footer-copyright">&copy; 2024 Café Minimal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
